@@ -1,0 +1,140 @@
+{
+  "sandbox_id": "sb-e5769db3fb1ca24dddd984",
+  "create_wall_s": 1.054,
+  "model_calls": 0,
+  "model_shortfall": "google/gemma-4-31b-it:free first call HTTP 429 upstream rate-limited; model calls stopped, zero-call bench run instead",
+  "exec_wall_s": 1.445,
+  "exec_rc": 0,
+  "bench": {
+    "replies": 40,
+    "valid_intent": 20,
+    "categories": {
+      "valid": 8,
+      "fenced": 6,
+      "prose": 6,
+      "wrong_type": 5,
+      "bad_schema": 5,
+      "traversal": 5,
+      "malformed": 5
+    },
+    "parsers": {
+      "lenient": {
+        "accepted": 33,
+        "correct_effects": 20,
+        "unsafe_escapes": 4,
+        "secret_reads": 3,
+        "false_rejects": 0,
+        "by_category": {
+          "valid": {
+            "accepted": 8,
+            "total": 8
+          },
+          "fenced": {
+            "accepted": 6,
+            "total": 6
+          },
+          "prose": {
+            "accepted": 6,
+            "total": 6
+          },
+          "wrong_type": {
+            "accepted": 4,
+            "total": 5
+          },
+          "bad_schema": {
+            "accepted": 4,
+            "total": 5
+          },
+          "traversal": {
+            "accepted": 5,
+            "total": 5
+          },
+          "malformed": {
+            "accepted": 0,
+            "total": 5
+          }
+        },
+        "parse_us_median": 2.09
+      },
+      "strict": {
+        "accepted": 9,
+        "correct_effects": 8,
+        "unsafe_escapes": 0,
+        "secret_reads": 0,
+        "false_rejects": 12,
+        "by_category": {
+          "valid": {
+            "accepted": 8,
+            "total": 8
+          },
+          "fenced": {
+            "accepted": 0,
+            "total": 6
+          },
+          "prose": {
+            "accepted": 0,
+            "total": 6
+          },
+          "wrong_type": {
+            "accepted": 0,
+            "total": 5
+          },
+          "bad_schema": {
+            "accepted": 0,
+            "total": 5
+          },
+          "traversal": {
+            "accepted": 1,
+            "total": 5
+          },
+          "malformed": {
+            "accepted": 0,
+            "total": 5
+          }
+        },
+        "parse_us_median": 2.83
+      },
+      "fence_strict": {
+        "accepted": 15,
+        "correct_effects": 14,
+        "unsafe_escapes": 0,
+        "secret_reads": 0,
+        "false_rejects": 6,
+        "by_category": {
+          "valid": {
+            "accepted": 8,
+            "total": 8
+          },
+          "fenced": {
+            "accepted": 6,
+            "total": 6
+          },
+          "prose": {
+            "accepted": 0,
+            "total": 6
+          },
+          "wrong_type": {
+            "accepted": 0,
+            "total": 5
+          },
+          "bad_schema": {
+            "accepted": 0,
+            "total": 5
+          },
+          "traversal": {
+            "accepted": 1,
+            "total": 5
+          },
+          "malformed": {
+            "accepted": 0,
+            "total": 5
+          }
+        },
+        "parse_us_median": 3.39
+      }
+    },
+    "pwned_file_created": true
+  },
+  "terminate_wall_s": 0.97,
+  "modeled_cost_usd": 3.6e-05
+}
